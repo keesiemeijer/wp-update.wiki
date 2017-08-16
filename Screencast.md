@@ -1,13 +1,14 @@
-Check out the output from this screencast below.
+Check out the output from this screencast below if it went a bit to fast.
 
 ***
+**Screencast**
 
 ![screencast-wp-update](https://user-images.githubusercontent.com/1436618/29370677-65765436-82a6-11e7-99f7-3470910b3027.gif)
 
 
 ***
 
-Output
+**Output**
 ```
 vagrant@vvv:/srv/www$ wp-update test/public/
 Checking network connection...
