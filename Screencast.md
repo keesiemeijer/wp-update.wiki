@@ -3,7 +3,7 @@ Check out the output from this screencast below if it went a bit to fast.
 ***
 **Screencast**
 
-![screencast-wp-update](https://user-images.githubusercontent.com/1436618/29370677-65765436-82a6-11e7-99f7-3470910b3027.gif)
+![screencast-wp-update](https://user-images.githubusercontent.com/1436618/29371854-c774f068-82a9-11e7-9776-402c7f55a9aa.gif)
 
 
 ***
