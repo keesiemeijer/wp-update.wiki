@@ -1,0 +1,1 @@
+![screencast-wp-update](https://user-images.githubusercontent.com/1436618/29370677-65765436-82a6-11e7-99f7-3470910b3027.gif)
