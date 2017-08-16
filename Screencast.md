@@ -1,7 +1,7 @@
 Check out the output from this screencast below.
 
 ***
-**Screencast** (delayed for readability)
+**Screencast** (slowed down for readability)
 
 ![screencast-wp-update](https://user-images.githubusercontent.com/1436618/29371854-c774f068-82a9-11e7-9776-402c7f55a9aa.gif)
 
