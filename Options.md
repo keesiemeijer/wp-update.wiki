@@ -21,4 +21,5 @@ Options extra:
 	-h, --help           Show help
 	-f, --force          Force update without confirmation prompts
 	-x, --no-db-backup   Don't make a database backup before and after updating
+	-d, --delete-backups Delete theme and plugin backups
 ```
